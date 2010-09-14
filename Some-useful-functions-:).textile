@@ -1,3 +1,6 @@
+http://gist.github.com/547099
+
+
 class Subject < ActiveRecord::Base
   validates_presence_of :name
   validates_uniqueness_of :name
